@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Library Management System</h1>
+
+    <div class="book-form">
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Book Title">
+
+        <input
+            type="text"
+            id="author"
+            placeholder="Author Name">
+
+        <select id="category">
+            <option>Technology</option>
+            <option>Science</option>
+            <option>Fiction</option>
+            <option>History</option>
+            <option>Biography</option>
+            <option>Other</option>
+        </select>
+
+        <button onclick="addBook()">
+            Add Book
+        </button>
+
+    </div>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search Book..."
+        onkeyup="searchBook()">
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Category</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="bookList">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
